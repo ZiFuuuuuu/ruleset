@@ -177,6 +177,7 @@ full:spt1.seed.net.tw
 full:spx.r2mpe.com.br
 full:st-fmt.midco.net
 full:st-lwr.midco.net
+full:st1.cfhcable.net
 full:st1.osawi.com.tr
 full:st1.scaleway.com
 full:st20.netspeed.tr
@@ -189,6 +190,7 @@ full:iad-rtr1.guwin.us
 full:iperf.gakijken.nl
 full:kami.smartone.com
 full:lon-rtr1.guwin.us
+full:mci-rtr1.guwin.us
 full:mirror.nforce.com
 full:mns.i-systems.com
 full:nico2004canada.de
@@ -293,6 +295,7 @@ full:www.librespeed.fi
 full:ch1.chtm.hinet.net
 full:ds19.vipconnect.mx
 full:eregli.flix.net.tr
+full:fetcy1.seed.net.tw
 full:fetdl2.seed.net.tw
 full:fetkt1.seed.net.tw
 full:fetml1.seed.net.tw
@@ -462,6 +465,7 @@ full:sp1.sellnett.com.br
 full:sp1.snsinternet.com
 full:sp1.suprinet.net.br
 full:sp2.clouddesktop.in
+full:speed.ambalanet.com
 full:speed.datahouse.net
 full:speed.fs-it.systems
 full:speed.malang.net.in
@@ -887,6 +891,7 @@ full:ncc-speed.kbro.com.tw
 full:nico2004-speedtest.de
 full:ntp-speed.kbro.com.tw
 full:nty-speed.kbro.com.tw
+full:ookla-lhr.as36231.net
 full:ookla.cozycritters.eu
 full:ookla.kernwifi.com.au
 full:ookla.mthnetworks.com
@@ -1883,6 +1888,7 @@ full:ookla-ks.mercuryfiber.com
 ookla-speedtests.e2ro.com
 full:ookla.la.ca.sharktech.net
 full:ookla.oriontelecom.com.br
+full:ookla.services.proxad.net
 full:ookla1.1und1-mobilfunk.de
 full:ookla2.1und1-mobilfunk.de
 full:ookla3.1und1-mobilfunk.de
@@ -2462,6 +2468,31 @@ full:speedtesthost.sasknet.sk.ca
 full:speedtestla.gethotwired.com
 full:speedtestlon.telefonica.com
 full:srv12.mtlcx03.fibrenoire.ca
+full:st02.speedtest.techminds.ca
+full:st03.speedtest.techminds.ca
+full:st05.speedtest.techminds.ca
+full:st06.speedtest.techminds.ca
+full:st07.speedtest.techminds.ca
+full:st08.speedtest.techminds.ca
+full:st09.speedtest.techminds.ca
+full:st11.speedtest.techminds.ca
+full:st12.speedtest.techminds.ca
+full:st13.speedtest.techminds.ca
+full:st14.speedtest.techminds.ca
+full:st15.speedtest.techminds.ca
+full:st17.speedtest.techminds.ca
+full:st18.speedtest.techminds.ca
+full:st22.speedtest.techminds.ca
+full:st24.speedtest.techminds.ca
+full:st26.speedtest.techminds.ca
+full:st27.speedtest.techminds.ca
+full:st28.speedtest.techminds.ca
+full:st31.speedtest.techminds.ca
+full:st32.speedtest.techminds.ca
+full:st33.speedtest.techminds.ca
+full:st35.speedtest.techminds.ca
+full:st36.speedtest.techminds.ca
+full:st37.speedtest.techminds.ca
 full:stbarriewireless.rogers.com
 full:stbowmanville.netcrawler.ca
 full:stguelphwireless.rogers.com
@@ -2930,6 +2961,7 @@ full:speedtest.accessoninternet.com
 full:speedtest.ade01.launtel.net.au
 full:speedtest.amazonasfiber.com.br
 full:speedtest.amazontelecom.com.br
+full:speedtest.ash.rolltide.network
 full:speedtest.atl1.jmfnetworks.net
 full:speedtest.belmontcountygig.com
 full:speedtest.bigventuresmedia.com
